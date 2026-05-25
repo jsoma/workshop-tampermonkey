@@ -21,3 +21,12 @@ sections:
     downloads:
       - "*.user.js"
       - "addresses.txt"
+    links:
+      - name: "Tampermonkey"
+        url: "https://www.tampermonkey.net/"
+      - name: "Violentmonkey (an open-source analog)"
+        url: "https://violentmonkey.github.io/"
+      - name: "Greasy Fork (user script collection)"
+        url: "http://greasyfork.org/"
+      - name: "Greasemonkey (Wikipedia)"
+        url: "https://en.wikipedia.org/wiki/Greasemonkey"

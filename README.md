@@ -1,22 +1,21 @@
 # Hack your CMS (and the rest of the web): Tampermonkey 101
 
-**Dataharvest 2026**
+**DataHarvest 2026**
 
-[Tampermonkey](https://www.tampermonkey.net/) is a **userscripts manager** that lets you run arbitrary code on any web site, effectively customizing the web to your whims. I'm too lazy to click a lot of buttons or cut and paste, so 
+Jonathan Soma
 
-I'm Jonathan Soma, a data journalism professor at Columbia University Journalism School. You can find me at [@dangerscarf](https://twitter.com/dangerscarf) and [js4571@columbia.edu](mailto:js4571@columbia.edu).
+A DataHarvest 2026 workshop on using Tampermonkey userscripts to customize websites, automate repetitive browser work, and export public records data.
 
-## Slides
+**[View the workshop materials](https://jsoma.github.io/workshop-tampermonkey/)**
 
-[PDF slides](slides.pdf), [Powerpoint slides](slides.pptx)
+[Open in Codespaces](https://codespaces.new/jsoma/workshop-tampermonkey?ref=main) | [View slides](https://jsoma.github.io/workshop-tampermonkey/tampermonkey.pdf) | [Download PPTX](https://jsoma.github.io/workshop-tampermonkey/tampermonkey.pptx)
 
-## Scripts
+## Materials
 
-- [Chicago buildings Excel exporter](chicago-buildings-export-excel.user.js)
-- [Chicago buildings batch processor](chicago-building-records-batch-export.user.js)
-- [Multi scheduler](sched-multi-schedule.user.js)
-- [Reading list generator](sched-reading-list.user.js)
+### Workshop files
 
-## My suggested workflow
+Download the userscripts and sample Chicago address list for the Tampermonkey workshop.
 
-Install Tampermonkey in Chrome, ask your coding agent to install the MCP for Chrome CDP so your Claude or Codex or whatever can talk directly to the browser, then explain what you want.
+The materials package includes the Chicago Building Records exporters, the DataHarvest Sched scripts, and addresses.txt.
+
+[Download materials](https://jsoma.github.io/workshop-tampermonkey/workshop-files/workshop-files-materials.zip)

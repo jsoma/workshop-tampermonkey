@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "tool": "workshop-publisher",
+  "tool_version": "0.1.0",
+  "built_at": "2026-05-25T13:49:28-04:00",
+  "project_root": "/Users/soma/Library/CloudStorage/Dropbox/Soma/Curriculum/2026-dataharvest/tampermonkey",
+  "config_path": "workshop-config.yaml",
+  "build_command": [
+    "workshop-publish"
+  ],
+  "build_target": null,
+  "title": "Hack your CMS (and the rest of the web): Tampermonkey 101",
+  "description": "A DataHarvest 2026 workshop on using Tampermonkey userscripts to customize websites, automate repetitive browser work, and export public records data.",
+  "event": "DataHarvest 2026",
+  "author": "Jonathan Soma",
+  "github_repo": "jsoma/workshop-tampermonkey",
+  "github_branch": "main",
+  "required_env_keys": [],
+  "site_dir": "docs",
+  "index_html": "docs/index.html",
+  "counts": {
+    "items": 0
+  }
+}
